@@ -1,0 +1,5 @@
+# Données locales BASE: traces, changements en attente, feedback, réglages machine. Jamais committées.
+.ai/trace/
+.ai/changes/
+.ai/feedback/
+.ai/studio.settings.json
